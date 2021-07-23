@@ -1,1 +1,1 @@
-Welcome to the NeuralNetworkAlgorithmExample wiki!
+Neural Network Algorithm Example made in Unity.
